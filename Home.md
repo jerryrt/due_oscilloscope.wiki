@@ -12,7 +12,7 @@ same window:
 
 [![The closed loop](img/01-loop-sine.png)](img/01-loop-sine.png)
 
-*Asked for 1.500 Vpp at 1 kHz. Measured 1.5256 V at 1,000.0 Hz, on `windows-desk`.*
+*Asked for 1.500 Vpp at 1 kHz. Measured 1.5200 V at 1,000.0 Hz, on `windows-desk`.*
 
 ## Start here
 

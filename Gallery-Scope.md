@@ -10,7 +10,7 @@ Rate, timebase and trigger. The rate is the one worth reading carefully: every r
 
 There is a signal here even though the generator is stopped, and it is not left over from the last run: a capture start runs the board's *internal* table generator, whose frequency is the trigger rate divided by twice its 256 points. So it tracks the preset exactly - 50,000/512 is 97.7 Hz, about two cycles in this 20 ms window, and 453,488/512 is 885.7 Hz, which is what Measure reads to the digit. The rate control is greyed out in loop mode instead, because there the generator owns both rates.
 
-*Captured on `windows-desk`, 2026-08-30 06:25:11.* Health alarm counters all zero, checked immediately before the grab.
+*Captured on `windows-desk`, 2026-08-30 09:01:38.* Health alarm counters all zero, checked immediately before the grab.
 
 ## Capture preset: 200 kHz
 
@@ -20,7 +20,7 @@ There is a signal here even though the generator is stopped, and it is not left 
 
 There is a signal here even though the generator is stopped, and it is not left over from the last run: a capture start runs the board's *internal* table generator, whose frequency is the trigger rate divided by twice its 256 points. So it tracks the preset exactly - 50,000/512 is 97.7 Hz, about two cycles in this 20 ms window, and 453,488/512 is 885.7 Hz, which is what Measure reads to the digit. The rate control is greyed out in loop mode instead, because there the generator owns both rates.
 
-*Captured on `windows-desk`, 2026-08-30 06:25:16.* Health alarm counters all zero, checked immediately before the grab.
+*Captured on `windows-desk`, 2026-08-30 09:01:44.* Health alarm counters all zero, checked immediately before the grab.
 
 ## Capture preset: max in-spec
 
@@ -36,7 +36,7 @@ The count not growing with duration is what made it a start-up condition rather 
 
 **This number had been on this pane for as long as anyone had been looking at it, and read as ordinary noise.** It surfaced because the script that takes these screenshots refuses to caption one *clean* while any alarm counter is non-zero. Every other picture here is verified against those counters immediately before the grab; this one is published with the defect showing, because restarting the run only incurs it again.
 
-*Captured on `windows-desk`, 2026-08-30 06:25:21.* **Health alarms standing: breaks 1, overruns 3** - on purpose; see above.
+*Captured on `windows-desk`, 2026-08-30 09:01:49.* **Health alarms standing: breaks 1, overruns 3** - on purpose; see above.
 
 ## Timebase: 1 ms
 
@@ -44,7 +44,7 @@ The count not growing with duration is what made it a start-up condition rather 
 
 The display keeps a ring in seconds, so the timebase chooses how much of that ring to draw and asks the device for nothing. Changing it costs no restart and loses no data. At 1 ms a 1 kHz tone is exactly one period, and the timing fields say so - *fewer than two periods in window* - while Vpp, mean and RMS still report. A frequency derived from a single period is a guess with a decimal point on it.
 
-*Captured on `windows-desk`, 2026-08-30 06:25:26.* Health alarm counters all zero, checked immediately before the grab.
+*Captured on `windows-desk`, 2026-08-30 09:02:00.* Health alarm counters all zero, checked immediately before the grab.
 
 ## Timebase: 100 ms
 
@@ -52,7 +52,7 @@ The display keeps a ring in seconds, so the timebase chooses how much of that ri
 
 The display keeps a ring in seconds, so the timebase chooses how much of that ring to draw and asks the device for nothing. Changing it costs no restart and loses no data.
 
-*Captured on `windows-desk`, 2026-08-30 06:25:27.* Health alarm counters all zero, checked immediately before the grab.
+*Captured on `windows-desk`, 2026-08-30 09:02:01.* Health alarm counters all zero, checked immediately before the grab.
 
 ## Timebase: 2 s
 
@@ -60,7 +60,7 @@ The display keeps a ring in seconds, so the timebase chooses how much of that ri
 
 The display keeps a ring in seconds, so the timebase chooses how much of that ring to draw and asks the device for nothing. Changing it costs no restart and loses no data. At 2 s it is 2,000 periods drawn into about 1,600 pixels, so the trace is a solid block. That is an honest picture of what the ring holds rather than a rendering fault, and the counters beside it stay at zero to prove the block is data and not damage.
 
-*Captured on `windows-desk`, 2026-08-30 06:25:29.* Health alarm counters all zero, checked immediately before the grab.
+*Captured on `windows-desk`, 2026-08-30 09:02:03.* Health alarm counters all zero, checked immediately before the grab.
 
 ## Trigger mode: off
 
@@ -68,7 +68,7 @@ The display keeps a ring in seconds, so the timebase chooses how much of that ri
 
 Free-runs. The trace holds still only when the rate divides evenly into the frame - which is a missing front-end feature, not a signal defect.
 
-*Captured on `windows-desk`, 2026-08-30 06:25:30.* Health alarm counters all zero, checked immediately before the grab.
+*Captured on `windows-desk`, 2026-08-30 09:02:11.* Health alarm counters all zero, checked immediately before the grab.
 
 ## Trigger mode: auto
 
@@ -76,7 +76,7 @@ Free-runs. The trace holds still only when the rate divides evenly into the fram
 
 Triggers when it can and free-runs when it cannot. The usable default.
 
-*Captured on `windows-desk`, 2026-08-30 06:25:31.* Health alarm counters all zero, checked immediately before the grab.
+*Captured on `windows-desk`, 2026-08-30 09:02:13.* Health alarm counters all zero, checked immediately before the grab.
 
 ## Trigger mode: normal
 
@@ -84,4 +84,4 @@ Triggers when it can and free-runs when it cannot. The usable default.
 
 Holds the last trace rather than drawing an untriggered one, so a lost trigger is visible as a frozen screen instead of a rolling mess.
 
-*Captured on `windows-desk`, 2026-08-30 06:25:33.* Health alarm counters all zero, checked immediately before the grab.
+*Captured on `windows-desk`, 2026-08-30 09:02:14.* Health alarm counters all zero, checked immediately before the grab.
