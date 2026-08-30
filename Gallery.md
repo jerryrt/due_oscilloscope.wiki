@@ -42,16 +42,3 @@ continuous is a trace that will eventually be believed when it should
 not be. Most instruments simply do not show you this. Here it is on
 screen, in red, while the picture still looks fine — which is exactly
 the situation the counter was built for.
-
-## An honest note about this gallery
-
-The first capture run was **wrong**, and the fix is recorded in the
-script. Changing the Shape control does not re-upload the waveform — the
-panel only sends when Play is toggled — so the first run produced four
-"shapes" that were all the same sine, under four confident captions. A
-figure that says something the data does not is the one failure this
-project treats as serious, and it took reading the images rather than
-trusting the script to catch it.
-
-`tools/gallery.py` now re-applies the waveform after any change, and
-prints a warning when a control clamps a value it was given.
