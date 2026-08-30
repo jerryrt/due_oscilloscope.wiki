@@ -1,0 +1,1 @@
+*A figure carries its bench and its date. Screenshots: `windows-desk`, Track B. Reference documentation lives in [the repository](https://github.com/jerryrt/due_oscilloscope), versioned with the code.*
